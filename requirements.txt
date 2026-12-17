@@ -1,0 +1,17 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+ipykernel
+datasets
+transformers
+sentence-transformers
+fastapi
+uvicorn
+pydantic
+python-dotenv
+joblib
+pytest
